@@ -4,7 +4,7 @@ A machine learning project that detects fraudulent credit card
 transactions using XGBoost and explains predictions with SHAP.
 
 ## Demo
-![Demo](expense_fraud.gif)
+![Demo](expense-fraud.gif)
 
 ## Results
 | Model | ROC-AUC | Fraud Precision | Fraud Recall |
